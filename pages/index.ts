@@ -1,0 +1,12 @@
+export { BasePage } from "./base.page";
+export { HeaderComponent } from "./components/header.component";
+export { HomePage } from "./home.page";
+export { LoginPage } from "./login.page";
+export { RegistrationPage } from "./registration.page";
+export { SearchResultsPage } from "./search-results.page";
+export { ProductPage } from "./product.page";
+export { CartPage } from "./cart.page";
+export { CheckoutPage } from "./checkout.page";
+export { PaymentPage } from "./payment.page";
+export { OrdersPage } from "./orders.page";
+export { ProfilePage } from "./profile.page";
